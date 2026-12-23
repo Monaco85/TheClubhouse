@@ -1,5 +1,11 @@
 # News
 
+## Alpha 3 (0.1.0)
+
+- New course: Treasure Run Island, 18 holes on a gloomy pirate island with a skull rock, a volcano, a shipwreck and a hole inside a crystal cave
+- One course, several moods: Treasure Run Island comes in different versions, for example deep in ghostly fog or in the middle of a volcanic eruption. The holes are the same. Download only the ones you like under “Courses”, they share one card when you choose a course
+- Watch out for the dynamite on Treasure Run Island: a ball that hits it sets it off
+
 ## Alpha 2 (0.1.0)
 
 - Merry Christmas! Play three holes on the same course between December 1 and 25 and your golfer gets a Santa hat to keep. Holes with typed-in shots do not count. You put it on under Settings → Players → Outfit
