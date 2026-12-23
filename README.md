@@ -1,66 +1,79 @@
 <div align="center">
 
-<img src="bilder/wappen.webp" alt="Golf Bitches crest" width="93">
+<h1>The Clubhouse by Golf Bitches</h1>
 
-# The Clubhouse by Golf Bitches
+<p>
+<a href="https://theclubhouse.monaco85.de"><picture>
+<source media="(max-width: 600px)" srcset="bilder/start-schmal.webp">
+<img src="bilder/start.webp" width="1000" alt="Golf on real courses. And on completely crazy ones. Four views from the game: GC Bruchstal, Teufelsgrat, Neon Range and Dock 9.">
+</picture></a>
+</p>
 
-**Golf on real courses. And on completely crazy ones.**
+**A free golf simulator for Windows and Mac.**<br>
+Play with your launch monitor, an Xbox controller or just your mouse.
 
-A free golf simulator for Windows and Mac. Play with your launch monitor, an Xbox controller or just your mouse.
+<a href="#get-the-alpha"><img src="bilder/knopf-windows.webp" height="40" alt="Get it for Windows"></a>
+<a href="#get-the-alpha"><img src="bilder/knopf-mac.webp" height="40" alt="Get it for Mac"></a>
+<a href="https://theclubhouse.monaco85.de"><img src="bilder/knopf-homepage.webp" height="40" alt="Homepage"></a>
+<a href="https://discord.gg/GKpNphzhDD"><img src="bilder/knopf-discord.webp" height="40" alt="Discord"></a>
 
-[Homepage](https://theclubhouse.monaco85.de) · [Discord](https://discord.gg/GKpNphzhDD) · [News](NEWS.md) · [Report a problem](../../issues)
+**Alpha 4 is here:** no controller? Swing with the mouse. [See all the news](NEWS.md)
+
+<a href="#for-your-simulator"><img src="bilder/weg-simulator.webp" width="49%" alt="Got a simulator? Real club, real ball. The Clubhouse shows the flight."></a>
+<a href="#for-your-sofa"><img src="bilder/weg-sofa.webp" width="49%" alt="Got a sofa? Both sticks back, both sticks forward. Timing is everything."></a>
 
 </div>
-
-> **Alpha 4 is here.** You can download more courses in the main menu under “Courses”.
->
-> **Windows:** Download the Windows ZIP file under [Releases](../../releases), extract all of it and run `TheClubhouse.exe`.
->
-> **Mac (first test version):** Download the [Mac ZIP file](https://github.com/Monaco85/TheClubhouse/releases/download/v0.1.0-alpha.4/TheClubhouse-0.1.0-alpha.4-Mac.zip), open it and move TheClubhouse to your Applications folder. If macOS blocks the first start, go to System Settings → Privacy & Security and click “Open Anyway”. You play with an Xbox controller or the mouse, launch monitors don’t work on the Mac yet. There are no in-game updates on the Mac yet either, so get new versions here. So far it has only been tested on one Mac with an M2 Pro.
 
 ## No two courses alike
 
 All pictures come straight from the game.
 
-<table>
-<tr>
-<td width="50%" valign="top"><img src="bilder/bruchtal.webp" alt="Green with a bunker and a TV tower at GC Bruchstal"><br>
-<b>GC Bruchstal, the real one</b><br>
-Modelled on a real course near Bruchsal in Germany, using official terrain data for every hill and slope.<br>
-18 holes · Par 72 · 5,627 m</td>
-<td width="50%" valign="top"><img src="bilder/teufelsgrat.webp" alt="Wooden bridge across a ravine at Teufelsgrat"><br>
-<b>Teufelsgrat, the fantasy course</b><br>
-Ravines, wooden bridges, a waterfall and a tee shot through a rock arch.<br>
-18 holes · Par 71 · 6,409 m</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="bilder/neon.webp" alt="Glowing targets on the Neon Range at night"><br>
-<b>Neon Range, the crazy one</b><br>
-Ten balls, glowing targets, one night in the city. The farther the target, the more points you score.</td>
-<td width="50%" valign="top"><img src="bilder/dock9.webp" alt="Tee between shipping containers at Dock 9"><br>
-<b>Dock 9, the one in the docks</b><br>
-Short holes between containers, tanks and chimneys.<br>
-9 holes · Par 27 · 410 m</td>
-</tr>
-<tr>
-<td colspan="2" valign="top"><img src="bilder/woody.webp" alt="Woodland fairway in the morning light at Woody Woodbecker" width="100%"><br>
-<b>Woody Woodbecker, the woodland course</b><br>
-Long fairways between the trees. Hit it straight and you’ll have more fun.<br>
-18 holes · Par 72 · 6,237 m</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="bilder/range.webp" alt="Hitting mat on the driving range with mountains behind"><br>
-<b>Driving Range</b> for practice, with your shot pattern and dispersion from the second shot on</td>
-<td width="50%" valign="top"><img src="bilder/chippingsee.webp" alt="Island green on the chipping course Pin &amp; Pine"><br>
-<b>Pin &amp; Pine</b> for your short game, with 13 targets from 15 to 75 metres</td>
-</tr>
-</table>
+<p>
+<picture>
+<source media="(max-width: 600px)" srcset="bilder/platz-bruchtal-schmal.webp">
+<img src="bilder/platz-bruchtal.webp" width="1000" alt="GC Bruchstal, the real one: 18 holes, par 72, 5,627 m. An old oak next to a bunker.">
+</picture>
+</p>
+
+Modelled on a real course near Bruchsal in Germany, using official terrain data for every hill and slope. Only the dwarf on the tenth tee isn’t there in real life.
+
+<p>
+<picture>
+<source media="(max-width: 600px)" srcset="bilder/platz-teufelsgrat-schmal.webp">
+<img src="bilder/platz-teufelsgrat.webp" width="1000" alt="Teufelsgrat, the fantasy course: 18 holes, par 71, 6,409 m. A tee with a view through a rock arch.">
+</picture>
+</p>
+
+Ravines, wooden bridges, a waterfall and a tee shot through a rock arch. This course exists nowhere, and your supply of golf balls is better off for it.
+
+<p>
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="bilder/film-neon-standbild.webp">
+<img src="bilder/film-neon.webp" width="1000" alt="Neon Range, the crazy one: a golfer swings with the controller, and the ball lands in a glowing target for 105 points.">
+</picture>
+</p>
+
+Ten balls, glowing targets, one night in the city. The farther the target, the more points you score, and everyone will want another go.
+
+<p align="center">
+<img src="bilder/platz-dock9.webp" width="49%" alt="Dock 9, the one in the docks: 9 holes, par 27, 410 m. Golf between containers and chimneys.">
+<img src="bilder/platz-woody.webp" width="49%" alt="Woody Woodbecker, the woodland course: 18 holes, par 72, 6,237 m. A fairway in the morning light.">
+<img src="bilder/platz-range.webp" width="49%" alt="Driving Range, with your shot pattern and dispersion from the second shot on.">
+<img src="bilder/platz-chippingsee.webp" width="49%" alt="Pin &amp; Pine, the chipping course: 13 targets from 15 to 75 metres.">
+</p>
+
+**Also in the game:** Treasure Run Island, 18 holes on a gloomy pirate island with a volcano, a shipwreck and a hole inside a crystal cave. Mind the dynamite.
 
 ## For your simulator
 
 You hit a real ball, and the numbers from your launch monitor shape its flight.
 
-<img src="bilder/schlagdaten.webp" alt="Ball flight at Teufelsgrat with ball speed, launch angle, spin and hole map" width="100%">
+<p>
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="bilder/film-simulator-standbild.webp">
+<img src="bilder/film-simulator.webp" width="1000" alt="Golf simulator room: a golfer tees off and the ball flies on across Teufelsgrat on the screen until it reaches the green.">
+</picture>
+</p>
 
 - **Connects via Open Connect:** The Clubhouse accepts shots from connectors that speak Open Connect. So far, the Garmin R10 is the only device we have tested ourselves. For now, this only works on Windows.
 - **Ball flight based on tour data:** The flight is tuned to PGA and LPGA Tour averages. Bounce and roll depend on the ground.
@@ -71,24 +84,35 @@ You hit a real ball, and the numbers from your launch monitor shape its flight.
 
 The left stick is your weight, the right one is your club. Full throttle alone won’t give you distance.
 
-<img src="bilder/schwung.webp" alt="The swing in five phases, with the position of both sticks below" width="100%">
+<img src="bilder/schwung.webp" width="1000" alt="The swing in five phases, with the position of both sticks below">
 
-- **Tutorial** with ten drills, each one demonstrated by the golfer
-- **Handicap:** You start at 36. Getting it down is up to you
-- **39 trophies** and 56 items for your outfit
-- **Shot of the Day:** a new challenge every day, three attempts
-
-## Together it’s a clubhouse
+<p>
+<picture>
+<source media="(max-width: 600px)" srcset="bilder/zahlen-schmal.webp">
+<img src="bilder/zahlen.webp" width="1000" alt="10 tutorial drills. 36 is your first handicap. 39 trophies to win. 3 attempts at the Shot of the Day.">
+</picture>
+</p>
 
 Up to four players compete on one PC, each with their own colour and their own bag. The game is available in English, German, French and Spanish.
 
-On our [Discord](https://discord.gg/GKpNphzhDD) you can find people to play with, get help and request new courses.
+<p>
+<a href="https://discord.gg/GKpNphzhDD"><picture>
+<source media="(max-width: 600px)" srcset="bilder/discord-schmal.webp">
+<img src="bilder/discord.webp" width="1000" alt="Together it’s a clubhouse. Join our Discord.">
+</picture></a>
+</p>
 
-## What alpha means
+On our Discord you can find people to play with, get help and request new courses.
 
-The game isn’t finished yet. It may crash, and a lot can still change between versions. See the [News](NEWS.md) for what’s new.
+## Get the alpha
 
-Did something go wrong? Open an [issue](../../issues) and tell us what happened and which version you are playing. The version is shown at the bottom of the main menu.
+Alpha 4 is free. Three courses are included, you can download the others under “Courses” in the main menu.
+
+**Windows:** Download the Windows ZIP file from the [Alpha 4 page](https://github.com/Monaco85/TheClubhouse/releases/tag/v0.1.0-alpha.4), extract all of it and run `TheClubhouse.exe`.
+
+**Mac (first test version):** Download the [Mac ZIP file](https://github.com/Monaco85/TheClubhouse/releases/download/v0.1.0-alpha.4/TheClubhouse-0.1.0-alpha.4-Mac.zip), open it and move TheClubhouse to your Applications folder. If macOS blocks the first start, go to System Settings → Privacy & Security and click “Open Anyway”. You play with an Xbox controller or the mouse, launch monitors don’t work on the Mac yet. There are no in-game updates on the Mac yet either, so get new versions here. So far it has only been tested on one Mac with an M2 Pro.
+
+The game isn’t finished yet. It may crash, and a lot can still change between versions. Did something go wrong? Open an [issue](../../issues) and tell us what happened and which version you are playing. The version is shown at the bottom of the main menu.
 
 ---
 
