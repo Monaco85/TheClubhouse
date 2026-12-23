@@ -5,6 +5,7 @@
 - New course: Treasure Run Island, 18 holes on a gloomy pirate island with a skull rock, a volcano, a shipwreck and a hole inside a crystal cave
 - One course, several moods: Treasure Run Island comes in different versions, for example deep in ghostly fog or in the middle of a volcanic eruption. The holes are the same. Download only the ones you like under “Courses”, they share one card when you choose a course
 - Watch out for the dynamite on Treasure Run Island: a ball that hits it sets it off
+- First test version for the Mac, played with an Xbox controller. Launch monitors and in-game updates don’t work on the Mac yet
 
 ## Alpha 2 (0.1.0)
 
