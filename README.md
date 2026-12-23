@@ -76,6 +76,7 @@ You hit a real ball, and the numbers from your launch monitor shape its flight.
 </p>
 
 - **Connects via Open Connect:** The Clubhouse accepts shots from connectors that speak Open Connect. So far, the Garmin R10 is the only device we have tested ourselves. For now, this only works on Windows.
+- **Garmin R10:** Works flawlessly for us with the free [gsp-r10-adapter](https://github.com/mholow/gsp-r10-adapter) by mholow. The port has to match on both sides: set `openConnect` → `port` to `921` in the adapter’s `settings.json` (that’s the default), or change the port in the game under Settings → Devices → Connection port.
 - **Ball flight based on tour data:** The flight is tuned to PGA and LPGA Tour averages. Bounce and roll depend on the ground.
 - **Your golf bag:** Set clubs and expected distances for each player, left-handers included.
 - **Greens you can read:** Colours and contour lines show the slope. The ideal line only appears if you want it.
