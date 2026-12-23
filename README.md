@@ -6,13 +6,17 @@
 
 **Golf on real courses. And on completely crazy ones.**
 
-A free golf simulator for Windows. Play with your launch monitor or with an Xbox controller.
+A free golf simulator for Windows and Mac. Play with your launch monitor or with an Xbox controller.
 
 [Homepage](https://theclubhouse.monaco85.de) · [Discord](https://discord.gg/GKpNphzhDD) · [News](NEWS.md) · [Report a problem](../../issues)
 
 </div>
 
-> **Alpha 3 is here.** Download the ZIP file under [Releases](../../releases), extract all of it and run `TheClubhouse.exe`. You can download more courses in the main menu under “Courses”.
+> **Alpha 3 is here.** You can download more courses in the main menu under “Courses”.
+>
+> **Windows:** Download the Windows ZIP file under [Releases](../../releases), extract all of it and run `TheClubhouse.exe`.
+>
+> **Mac (first test version):** Download the [Mac ZIP file](https://github.com/Monaco85/TheClubhouse/releases/download/v0.1.0-alpha.3/TheClubhouse-0.1.0-alpha.3-Mac.zip), open it and move TheClubhouse to your Applications folder. If macOS blocks the first start, go to System Settings → Privacy & Security and click “Open Anyway”. You play with an Xbox controller, launch monitors don’t work on the Mac yet. There are no in-game updates on the Mac yet either, so get new versions here. So far it has only been tested on one Mac with an M2 Pro.
 
 ## No two courses alike
 
@@ -58,7 +62,7 @@ You hit a real ball, and the numbers from your launch monitor shape its flight.
 
 <img src="bilder/schlagdaten.webp" alt="Ball flight at Teufelsgrat with ball speed, launch angle, spin and hole map" width="100%">
 
-- **Connects via Open Connect:** The Clubhouse accepts shots from connectors that speak Open Connect. So far, the Garmin R10 is the only device we have tested ourselves.
+- **Connects via Open Connect:** The Clubhouse accepts shots from connectors that speak Open Connect. So far, the Garmin R10 is the only device we have tested ourselves. For now, this only works on Windows.
 - **Ball flight based on tour data:** The flight is tuned to PGA and LPGA Tour averages. Bounce and roll depend on the ground.
 - **Your golf bag:** Set clubs and expected distances for each player, left-handers included.
 - **Greens you can read:** Colours and contour lines show the slope. The ideal line only appears if you want it.
