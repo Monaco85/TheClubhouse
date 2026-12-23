@@ -58,7 +58,7 @@ Du schlägst einen echten Ball, und die Werte deines Launch Monitors bestimmen d
 
 <img src="bilder/schlagdaten.webp" alt="Ballflug auf Teufelsgrat mit Balltempo, Abflugwinkel, Spin und Lochkarte" width="100%">
 
-- **Anschluss über Open Connect:** The Clubhouse nimmt Schläge von Connectoren an, die Open Connect sprechen. Welche Geräte wir selbst getestet haben, steht hier zum Start der Alpha.
+- **Anschluss über Open Connect:** The Clubhouse nimmt Schläge von Connectoren an, die Open Connect sprechen. Selbst getestet haben wir bisher nur den Garmin R10.
 - **Ballflug nach Tourdaten:** Der Flug ist an Durchschnittswerte der PGA und LPGA Tour angepasst. Aufprall und Ausrollen hängen vom Boden ab.
 - **Dein Golfbag:** Lege Schläger und erwartete Weiten für jeden Spieler fest, auch für Linkshänder.
 - **Lesbare Grüns:** Farben und Höhenlinien zeigen das Gefälle. Die Ideallinie blendest du nur ein, wenn du sie willst.
