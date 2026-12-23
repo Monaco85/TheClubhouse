@@ -1,0 +1,24 @@
+# News
+
+## Alpha 1 (0.1.0)
+
+The first version for testers.
+
+- Neon Range with a high-score round: ten balls, and targets farther away are worth more points
+- Seven courses: GC Bruchstal, Teufelsgrat, Woody Woodbecker, Dock 9, Pin & Pine, Driving Range and Neon Range. Driving Range, Neon Range and Pin & Pine are included, you can download the others in the main menu under “Courses”
+- The ball casts a shadow while it is in the air
+- Golfer with their own outfit, and a tutorial for swinging with the Xbox controller
+- Shot of the Day: a new challenge every day, three attempts, up to three stars
+- Handicap for controller players: you start at 36 with a 180-metre driver, and you have to earn every step up to 270 metres
+- Aim right on the course: the camera flies over the landing zone and you set the spot
+- You start out as Larry: 39 trophies and 55 collectible items make your golfer cooler, from the first crest to tattoos and a Viking helmet
+- Courses can bring their own trophies and outfit items. GC Bruchstal is the first, with six trophies from Orc Scare to Elven Eye
+- Clubhouse: swap player cards with friends and compare yourselves directly
+- The best player on a course wears the crown
+- The golfer cheers, dances or throws the club, and the controller vibrates on the backswing and at impact
+- Worldwide leaderboard for the high-score round, only if you turn it on
+- Report a problem with F9: the game adds a picture and the log, you just write what happened
+- Up to four golfers on one PC: add and delete them in the settings under “Players”
+- From now on you can download new versions right in the main menu, and your courses and saved games stay
+- The version is shown in the main menu and in the settings
+- The game tells you when a course needs a newer version
