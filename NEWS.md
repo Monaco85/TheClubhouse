@@ -1,5 +1,10 @@
 # News
 
+## Alpha 4 (0.1.0)
+
+- No controller? Swing with the mouse: press M, hold the right button, pull back, push forward and left-click at the right moment. There is a tutorial under F1 → Mouse. It counts like the controller, for your handicap, trophies and high scores
+- The old window for typing in carry distances is gone. Play with your launch monitor, a controller or the mouse
+
 ## Alpha 3 (0.1.0)
 
 - New course: Treasure Run Island, 18 holes on a gloomy pirate island with a skull rock, a volcano, a shipwreck and a hole inside a crystal cave

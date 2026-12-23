@@ -6,13 +6,13 @@
 
 **Golf on real courses. And on completely crazy ones.**
 
-A free golf simulator for Windows and Mac. Play with your launch monitor or with an Xbox controller.
+A free golf simulator for Windows and Mac. Play with your launch monitor, an Xbox controller or, on Windows, just your mouse.
 
 [Homepage](https://theclubhouse.monaco85.de) · [Discord](https://discord.gg/GKpNphzhDD) · [News](NEWS.md) · [Report a problem](../../issues)
 
 </div>
 
-> **Alpha 3 is here.** You can download more courses in the main menu under “Courses”.
+> **Alpha 4 is here.** You can download more courses in the main menu under “Courses”.
 >
 > **Windows:** Download the Windows ZIP file under [Releases](../../releases), extract all of it and run `TheClubhouse.exe`.
 >
