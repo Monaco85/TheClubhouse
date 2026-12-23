@@ -6,7 +6,7 @@
 
 **Golf on real courses. And on completely crazy ones.**
 
-A free golf simulator for Windows and Mac. Play with your launch monitor, an Xbox controller or, on Windows, just your mouse.
+A free golf simulator for Windows and Mac. Play with your launch monitor, an Xbox controller or just your mouse.
 
 [Homepage](https://theclubhouse.monaco85.de) · [Discord](https://discord.gg/GKpNphzhDD) · [News](NEWS.md) · [Report a problem](../../issues)
 
@@ -16,7 +16,7 @@ A free golf simulator for Windows and Mac. Play with your launch monitor, an Xbo
 >
 > **Windows:** Download the Windows ZIP file under [Releases](../../releases), extract all of it and run `TheClubhouse.exe`.
 >
-> **Mac (first test version):** Download the [Mac ZIP file](https://github.com/Monaco85/TheClubhouse/releases/download/v0.1.0-alpha.3/TheClubhouse-0.1.0-alpha.3-Mac.zip), open it and move TheClubhouse to your Applications folder. If macOS blocks the first start, go to System Settings → Privacy & Security and click “Open Anyway”. You play with an Xbox controller, launch monitors don’t work on the Mac yet. There are no in-game updates on the Mac yet either, so get new versions here. So far it has only been tested on one Mac with an M2 Pro.
+> **Mac (first test version):** Download the [Mac ZIP file](https://github.com/Monaco85/TheClubhouse/releases/download/v0.1.0-alpha.4/TheClubhouse-0.1.0-alpha.4-Mac.zip), open it and move TheClubhouse to your Applications folder. If macOS blocks the first start, go to System Settings → Privacy & Security and click “Open Anyway”. You play with an Xbox controller or the mouse, launch monitors don’t work on the Mac yet. There are no in-game updates on the Mac yet either, so get new versions here. So far it has only been tested on one Mac with an M2 Pro.
 
 ## No two courses alike
 
