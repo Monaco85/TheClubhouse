@@ -1,5 +1,9 @@
 # News
 
+## Alpha 2 (0.1.0)
+
+- Merry Christmas! Play three holes on the same course between December 1 and 25 and your golfer gets a Santa hat to keep. Holes with typed-in shots do not count. You put it on under Settings → Players → Outfit
+
 ## Alpha 1 (0.1.0)
 
 The first version for testers.

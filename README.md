@@ -12,7 +12,7 @@ A free golf simulator for Windows. Play with your launch monitor or with an Xbox
 
 </div>
 
-> **Alpha 1 is here.** Download the ZIP file under [Releases](../../releases), extract all of it and run `TheClubhouse.exe`. You can download more courses in the main menu under “Courses”.
+> **Alpha 2 is here.** Download the ZIP file under [Releases](../../releases), extract all of it and run `TheClubhouse.exe`. You can download more courses in the main menu under “Courses”.
 
 ## No two courses alike
 
@@ -71,7 +71,7 @@ The left stick is your weight, the right one is your club. Full throttle alone w
 
 - **Tutorial** with ten drills, each one demonstrated by the golfer
 - **Handicap:** You start at 36. Getting it down is up to you
-- **39 trophies** and 55 items for your outfit
+- **39 trophies** and 56 items for your outfit
 - **Shot of the Day:** a new challenge every day, three attempts
 
 ## Together it’s a clubhouse
