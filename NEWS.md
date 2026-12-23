@@ -1,5 +1,14 @@
 # News
 
+## Alpha 5 (0.1.0)
+
+- More realistic ball flight with the controller and the mouse: every club now has the spin a typical amateur gets, so the ball rolls out more after it lands
+- How you hit it matters more: thin shots spin less and fat shots spin more, a draw flies a little farther and a pull a little shorter
+- Play in the mountains or in the cold: set the altitude and the temperature under Settings, and shots measured by your launch monitor fly farther or shorter
+- The trail now follows the ball until it has almost stopped, and you can see a light mark where it first landed
+- The ball is drawn a little larger, so it is easier to see
+- When you aim, you can see how much higher or lower your target is
+
 ## Alpha 4 (0.1.0)
 
 - No controller? Swing with the mouse: press M, hold the right button, pull back, push forward and left-click at the right moment. There is a tutorial under F1 → Mouse. It counts like the controller, for your handicap, trophies and high scores
