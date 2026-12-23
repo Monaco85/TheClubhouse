@@ -17,7 +17,7 @@ Play with your launch monitor, an Xbox controller or just your mouse.
 <a href="https://theclubhouse.monaco85.de"><img src="bilder/knopf-homepage.webp" height="40" alt="Homepage"></a>
 <a href="https://discord.gg/GKpNphzhDD"><img src="bilder/knopf-discord.webp" height="40" alt="Discord"></a>
 
-**Alpha 5 is here:** more realistic ball flight, with the right spin for every club. [See all the news](NEWS.md)
+**Alpha 6 is here:** set up your round before it starts, and uphill and downhill shots now count. [See all the news](NEWS.md)
 
 <a href="#for-your-simulator"><img src="bilder/weg-simulator.webp" width="49%" alt="Got a simulator? Real club, real ball. The Clubhouse shows the flight."></a>
 <a href="#for-your-sofa"><img src="bilder/weg-sofa.webp" width="49%" alt="Got a sofa? Both sticks back, both sticks forward. Timing is everything."></a>
@@ -107,9 +107,9 @@ On our Discord you can find people to play with, get help and request new course
 
 ## Get the alpha
 
-Alpha 5 is free. Three courses are included, you can download the others under “Courses” in the main menu.
+Alpha 6 is free. Three courses are included, you can download the others under “Courses” in the main menu.
 
-**Windows:** Download the Windows ZIP file from the [Alpha 5 page](https://github.com/Monaco85/TheClubhouse/releases/tag/v0.1.0-alpha.5), extract all of it and run `TheClubhouse.exe`.
+**Windows:** Download the Windows ZIP file from the [Alpha 6 page](https://github.com/Monaco85/TheClubhouse/releases/tag/v0.1.0-alpha.6), extract all of it and run `TheClubhouse.exe`.
 
 **Mac (first test version, still Alpha 4):** Download the [Mac ZIP file](https://github.com/Monaco85/TheClubhouse/releases/download/v0.1.0-alpha.4/TheClubhouse-0.1.0-alpha.4-Mac.zip), open it and move TheClubhouse to your Applications folder. If macOS blocks the first start, go to System Settings → Privacy & Security and click “Open Anyway”. You play with an Xbox controller or the mouse, launch monitors don’t work on the Mac yet. There are no in-game updates on the Mac yet either, so get new versions here. So far it has only been tested on one Mac with an M2 Pro.
 

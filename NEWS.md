@@ -1,5 +1,17 @@
 # News
 
+## Alpha 6 (0.1.0)
+
+Most of this comes from your reports. Thank you!
+
+- Set up your round before it starts: players, tee, pins, green speed, wind and more on one page. The game remembers the course settings for each course
+- Uphill and downhill count now: your clubs show their distance on level ground, and next to the distance to the pin you see how long the shot plays, for example “97 m (plays 72)”
+- The ball no longer gets stuck in bunkers. It bounces once and rolls on through the sand
+- Hitting it straight is harder with the controller and the mouse, and the stick dead zone setting is gone
+- Download several courses in a row: put them in the queue under “Courses”
+- The ball flies a little faster on screen and sinks when it lands in the water
+- Fixed: your golfer’s knees bent backwards in some celebrations, and long course names were cut off
+
 ## Alpha 5 (0.1.0)
 
 - More realistic ball flight with the controller and the mouse: every club now has the spin a typical amateur gets, so the ball rolls out more after it lands
