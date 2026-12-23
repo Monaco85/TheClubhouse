@@ -12,7 +12,7 @@ Ein kostenloser Golfsimulator für Windows. Spiel mit deinem Launch Monitor oder
 
 </div>
 
-> **Alpha 1 ist in Arbeit.** Einen Download gibt es noch nicht. Sobald die erste Version bereitsteht, findest du sie hier unter [Releases](../../releases).
+> **Alpha 1 ist da.** Lade die ZIP-Datei unter [Releases](../../releases) herunter, entpacke sie ganz und starte `TheClubhouse.exe`. Weitere Plätze lädst du im Startmenü unter „Plätze laden“.
 
 ## Kein Platz wie der andere
 
