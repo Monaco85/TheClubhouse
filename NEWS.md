@@ -1,5 +1,14 @@
 # News
 
+## Alpha 7 (0.1.0)
+
+- Your golfer looks and moves more naturally: they watch the ball, blink, breathe, hold the finish and show how they feel about the shot. Skin, hair and clothes have more detail
+- The outfit page is much clearer: five groups, color swatches you pick with one click, and locked items tell you how to get them
+- Trees and shadows no longer change while the camera follows the ball (graphics quality High and above)
+- Tall grass now grows right up to your ball, at every graphics quality
+- Two new courses to download under “Courses”: Cliffhanger, nine short holes with huge drops, and Azalea Ridge with 18 holes
+- Fixed: after a restart, the graphics quality “Course default” could stay on the quality you used last
+
 ## Alpha 6 (0.1.0)
 
 Most of this comes from your reports. Thank you!
