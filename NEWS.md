@@ -1,5 +1,11 @@
 # News
 
+## Alpha 8 (0.1.0)
+
+- Your golfer looks better up close: hair with real strands instead of gray patches, rounder shapes, softer folds in the clothes and a proper mouth when they cheer
+- New in the clubhouse: “Connect phone” shows a QR code that syncs your golfers, trophies and best rounds with our Android app. The app is still in testing and not available to everyone yet
+- Fixed: golfers on the player cards faced away and were cut off
+
 ## Alpha 7 (0.1.0)
 
 - Your golfer looks and moves more naturally: they watch the ball, blink, breathe, hold the finish and show how they feel about the shot. Skin, hair and clothes have more detail
