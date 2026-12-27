@@ -111,7 +111,7 @@ Alpha 8 is free. Three courses are included, you can download the others under �
 
 **Windows:** Download the Windows ZIP file from the [Alpha 8 page](https://github.com/Monaco85/TheClubhouse/releases/tag/v0.1.0-alpha.8), extract all of it and run `TheClubhouse.exe`.
 
-**Mac (first test version, still Alpha 4):** Download the [Mac ZIP file](https://github.com/Monaco85/TheClubhouse/releases/download/v0.1.0-alpha.4/TheClubhouse-0.1.0-alpha.4-Mac.zip), open it and move TheClubhouse to your Applications folder. If macOS blocks the first start, go to System Settings → Privacy & Security and click “Open Anyway”. You play with an Xbox controller or the mouse, launch monitors don’t work on the Mac yet. There are no in-game updates on the Mac yet either, so get new versions here. So far it has only been tested on one Mac with an M2 Pro.
+**Mac (first test version, Alpha 8):** Download the [Mac ZIP file](https://github.com/Monaco85/TheClubhouse/releases/download/v0.1.0-alpha.8/TheClubhouse-0.1.0-alpha.8-Mac.zip), open it and move TheClubhouse to your Applications folder. If macOS blocks the first start, go to System Settings → Privacy & Security and click “Open Anyway”. You play with an Xbox controller or the mouse, launch monitors don’t work on the Mac yet. There are no in-game updates on the Mac yet either, so get new versions here. So far it has only been tested on one Mac with an M2 Pro.
 
 The game isn’t finished yet. It may crash, and a lot can still change between versions. Did something go wrong? Open an [issue](../../issues) and tell us what happened and which version you are playing. The version is shown at the bottom of the main menu.
 
