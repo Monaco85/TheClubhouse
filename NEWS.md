@@ -1,5 +1,14 @@
 # News
 
+## Alpha 9 (0.1.0)
+
+- **Play together online:** open a game under “Multiplayer”, share the code and play a round with up to four people. You see the others on the course, their shots and their balls. PC and Android play together; the Android app is still in testing
+- **Putting is up to you now:** how far you pull the stick or the mouse back sets the distance, just like in the Android app. No more preset distance and no more golden line, unless you turn on the ideal line
+- Courses download in the background. Keep playing, a small message tells you when a course is ready
+- Choose who plays before the round: any golfer can now play alone, not just the first one
+- The switch for the shades is now also under “Body” on the outfit page
+- GC Bruchstal: play hole 10 in par or better and watch the dwarf
+
 ## Alpha 8 (0.1.0)
 
 - Your golfer looks better up close: hair with real strands instead of gray patches, rounder shapes, softer folds in the clothes and a proper mouth when they cheer

@@ -17,12 +17,20 @@ Play with your launch monitor, an Xbox controller or just your mouse.
 <a href="https://theclubhouse.monaco85.de"><img src="bilder/knopf-homepage.webp" height="40" alt="Homepage"></a>
 <a href="https://discord.gg/GKpNphzhDD"><img src="bilder/knopf-discord.webp" height="40" alt="Discord"></a>
 
-**Alpha 8 is here:** your golfer looks better up close, with real strands of hair, rounder shapes and softer clothes. [See all the news](NEWS.md)
+**Alpha 9 is here:** play online with up to three friends, each on their own device. Putting is up to you now, and courses download in the background. [See all the news](NEWS.md)
 
 <a href="#for-your-simulator"><img src="bilder/weg-simulator.webp" width="49%" alt="Got a simulator? Real club, real ball. The Clubhouse shows the flight."></a>
 <a href="#for-your-sofa"><img src="bilder/weg-sofa.webp" width="49%" alt="Got a sofa? Both sticks back, both sticks forward. Timing is everything."></a>
 
 </div>
+
+## Four friends, one round
+
+<img src="bilder/mehrspieler.webp" width="1000" alt="Three golfers side by side on a tee above the sea at Cliffhanger, with their names above them and the score of all four players on the left.">
+
+New in Alpha 9: open a game under “Multiplayer” and send your friends the code, or leave it open so anyone can join. You stand on the tee together, see each other swing and follow every ball. Everyone plays the same hole at the same time, so nobody has to wait.
+
+Our Android app joins the same round. It is still in testing and not available to everyone yet. Multiplayer comes to the Mac with the next Mac version.
 
 ## No two courses alike
 
@@ -94,7 +102,7 @@ The left stick is your weight, the right one is your club. Full throttle alone w
 </picture>
 </p>
 
-Up to four players compete on one PC, each with their own colour and their own bag. The game is available in English, German, French and Spanish.
+Up to four players compete on one PC, each with their own colour and their own bag, or online, each on their own device. The game is available in English, German, French and Spanish.
 
 <p>
 <a href="https://discord.gg/GKpNphzhDD"><picture>
@@ -107,11 +115,11 @@ On our Discord you can find people to play with, get help and request new course
 
 ## Get the alpha
 
-Alpha 8 is free. Three courses are included, you can download the others under “Courses” in the main menu.
+Alpha 9 is free. Three courses are included, you can download the others under “Courses” in the main menu.
 
-**Windows:** Download the Windows ZIP file from the [Alpha 8 page](https://github.com/Monaco85/TheClubhouse/releases/tag/v0.1.0-alpha.8), extract all of it and run `TheClubhouse.exe`.
+**Windows:** Download the Windows ZIP file from the [Alpha 9 page](https://github.com/Monaco85/TheClubhouse/releases/tag/v0.1.0-alpha.9), extract all of it and run `TheClubhouse.exe`.
 
-**Mac (first test version, Alpha 8):** Download the [Mac ZIP file](https://github.com/Monaco85/TheClubhouse/releases/download/v0.1.0-alpha.8/TheClubhouse-0.1.0-alpha.8-Mac.zip), open it and move TheClubhouse to your Applications folder. If macOS blocks the first start, go to System Settings → Privacy & Security and click “Open Anyway”. You play with an Xbox controller or the mouse, launch monitors don’t work on the Mac yet. There are no in-game updates on the Mac yet either, so get new versions here. So far it has only been tested on one Mac with an M2 Pro.
+**Mac (first test version, Alpha 8):** Download the [Mac ZIP file](https://github.com/Monaco85/TheClubhouse/releases/download/v0.1.0-alpha.8/TheClubhouse-0.1.0-alpha.8-Mac.zip), open it and move TheClubhouse to your Applications folder. If macOS blocks the first start, go to System Settings → Privacy & Security and click “Open Anyway”. You play with an Xbox controller or the mouse, launch monitors and multiplayer don’t work on the Mac yet. There are no in-game updates on the Mac yet either, so get new versions here. So far it has only been tested on one Mac with an M2 Pro.
 
 The game isn’t finished yet. It may crash, and a lot can still change between versions. Did something go wrong? Open an [issue](../../issues) and tell us what happened and which version you are playing. The version is shown at the bottom of the main menu.
 
