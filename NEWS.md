@@ -1,5 +1,40 @@
 # News
 
+## Alpha 10 (0.1.0)
+
+Most of this comes from your reports again. Thank you!
+
+- Putting with controller and mouse is about feel now: the longer you hold, the farther the ball rolls, and the scale is the same on every green. A tap-in takes a moment, 10 meters just under two seconds. Pull the stick back only part of the way to charge more slowly and fine-tune the distance. The controller ticks at 1, 4, 10, 20 and 30 meters. On difficulty Easy a gold line still shows the suggested length
+- The swing display now sits at the bottom center, right below your golfer, instead of far off to the right
+- Approach shots and chips stop sooner: greens grip more and short shots carry more spin
+- The loading bar is now a slim strip at the top, so it no longer covers the course name in the picture
+- “Concede hole” is there from the tee on, bottom right, and with a controller it shows the right button
+- Teufelsgrat: the ball sits on the ground instead of floating above it
+- The length bar now shows meters: how far the shot flies at the gold line, with the bar full and at a few marks in between, so you can leave room for the roll. It never charges further than it shows
+- Your golfer adapts to the slope: with the ball below the feet they bend their knees, with the ball above them they stand taller
+- Fairways and greens on Woody Woodbecker and GC Bruchstal no longer show a repeating pattern
+- Bunkers on Azalea Ridge: softer edges and sand that no longer glares
+- Greens on Cliffhanger, Azalea Ridge and Treasure Run Island now have a mowing pattern instead of one flat color
+- No more green tufts of grass in the pine straw around your ball
+- Green speed now counts for chips and putts: on slow greens the same stroke stops sooner, on fast ones it rolls out farther. The meters on the putting bar are for stimp 8, the rest is up to you
+- The slope overlay on the green is calmer and easier to read
+- “Courses” has filters for full courses, short courses and practice, and shows a picture of the course
+- Clubhouse: the players on this PC and your friends now have separate pages, and you can delete friends right on their card
+- Coming with our next server update: short codes like CLUB-K7PX4M for your player card. Until then you still get the long text
+- Multiplayer: other players no longer vanish on the green. If someone stands in your line, they step aside
+- Also with the next server update: in multiplayer, the host can set one controller difficulty for everyone
+- Tall grass is visible much farther: 300 m at Ultra, 250 m at Very High, 200 m at High, 100 m at Medium and 50 m at Low. If the game runs slower now, choose a lower graphics quality
+- GC Bruchstal and Teufelsgrat: tall grass now really stands as far out as your graphics level says. Before, it sank into the ground beyond 36 m and only grew while the ball was in the air
+- Tall grass costs far less now: distant grass is drawn with fewer blades, so courses with a lot of rough run much smoother at the same graphics level
+- Graphics levels below High are lighter: Medium drops screen reflections and contact shadows and shortens shadows, Low and Very Low shorten them further and use simpler models
+- Smoother picture on courses with dense forest: distant trees hidden behind others are left out
+- The grass around the ball no longer builds up strangely on fairways and driving ranges
+- “Back” is always in the same place, and the ball marker is a little smaller
+- Fixed: the game could crash when switching to the mouse swing with M
+- Fixed: on Woody Woodbecker the ball could disappear next to fairways and greens
+- Woody Woodbecker: no more black lines along the edges of fairway and first cut
+- Azalea Ridge: the pines are green instead of looking snowed in, and their trunks no longer float above the ground
+
 ## Alpha 9 (0.1.0)
 
 - **Play together online:** open a game under “Multiplayer”, share the code and play a round with up to four people. You see the others on the course, their shots and their balls. PC and Android play together; the Android app is still in testing

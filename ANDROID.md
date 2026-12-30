@@ -1,5 +1,16 @@
 # News for the Android app
 
+## Android 10 (0.1.0)
+
+- Approach shots and chips stop sooner: greens grip more and short shots carry more spin
+- Short putts are much easier to dose: pulling all the way back now means 4, 8, 15, 22 or 30 m depending on the putt, not always 25 m
+- Green speed now counts for chips too: on slow greens the ball stops sooner, on fast ones it rolls out farther
+- Your golfer adapts to the slope of the ground
+- Delete friends right on their card
+- Multiplayer: other players no longer vanish on the green
+- Coming with our next server update: short codes for your player card, and one difficulty for everyone in multiplayer
+- “Back” is always in the same place
+
 ## Android 7 (0.1.0)
 
 The first public version. It is a test version, so expect a few bugs.
