@@ -1,5 +1,19 @@
 # News
 
+## Alpha 11 (0.1.0)
+
+New versions of your courses are waiting under “Courses”, and our server got an update.
+
+- Driving Range: a new alpine look with snowy mountains and a pond, and it runs faster. The flags and distances are the same
+- GC Bruchstal: crisp mowing lines and real, taller grass in the first cut
+- GC Bruchstal: dwarves, orcs and elves guard the tees instead of the golden rings, and a fairytale tower with our crest stands where the TV tower was
+- Teufelsgrat: every hole has its own tee now, from stone-walled lookouts and timber decks to round mounds, instead of 18 times the same steps
+- Teufelsgrat: clean edges between fairway, first cut and tall grass
+- Cliffhanger: on holes 2 and 9 you can finally see the green from the tee, and the mound in front of the 7th tee is gone
+- Share your player card with a short code like CLUB-K7PX4M instead of a very long text
+- Multiplayer: the host can set one controller difficulty for everyone
+- “Courses” now shows a picture of every course before you download it
+
 ## Alpha 10 (0.1.0)
 
 Most of this comes from your reports again. Thank you!

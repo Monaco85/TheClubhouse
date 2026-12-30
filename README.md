@@ -18,7 +18,7 @@ Play with your launch monitor, an Xbox controller, your mouse or two thumbs on y
 <a href="https://theclubhouse.monaco85.de"><img src="bilder/knopf-homepage.webp" height="40" alt="Homepage"></a>
 <a href="https://discord.gg/GKpNphzhDD"><img src="bilder/knopf-discord.webp" height="40" alt="Discord"></a>
 
-**Alpha 10 is here, for Windows and Android:** putting is all about feel, chips and approach shots stop sooner, and courses with a lot of tall grass run much smoother. [See all the news](NEWS.md)
+**Alpha 11 is here:** a new alpine driving range, crisp edges on GC Bruchstal and Teufelsgrat, and short codes to share your player card. [See all the news](NEWS.md)
 
 <a href="#for-your-simulator"><img src="bilder/weg-simulator.webp" width="49%" alt="Got a simulator? Real club, real ball. The Clubhouse shows the flight."></a>
 <a href="#for-your-sofa"><img src="bilder/weg-sofa.webp" width="49%" alt="Got a sofa? Both sticks back, both sticks forward. Timing is everything."></a>
@@ -116,9 +116,9 @@ On our Discord you can find people to play with, get help and request new course
 
 ## Get the alpha
 
-Alpha 10 is free. Three courses are included, you can download the others under “Courses” in the main menu.
+Alpha 11 is free. Three courses are included, you can download the others under “Courses” in the main menu.
 
-**Windows:** Download the Windows ZIP file from the [Alpha 10 page](https://github.com/Monaco85/TheClubhouse/releases/tag/v0.1.0-alpha.10), extract all of it and run `TheClubhouse.exe`.
+**Windows:** Download the Windows ZIP file from the [Alpha 11 page](https://github.com/Monaco85/TheClubhouse/releases/tag/v0.1.0-alpha.11), extract all of it and run `TheClubhouse.exe`.
 
 **Android (test version):** Download the [app](https://github.com/Monaco85/TheClubhouse/releases/download/android-10/TheClubhouse-0.1.0-android.10.apk) (106 MB) right on your phone and tap it. Android asks whether your browser may install apps. Allow it for this step. You need Android 8 or later. You swing with two thumbs, and you download GC Bruchstal and Cliffhanger in the app. Launch monitors don’t work on the phone. [What’s new in the app](ANDROID.md)
 
