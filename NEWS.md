@@ -1,5 +1,12 @@
 # News
 
+## Alpha 12 (0.1.0)
+
+- Tournaments with friends: pick a course, set how long everyone has to play, from an hour to several weeks, and choose the rules for all: tees, flags, wind, green speed, gimmes and difficulty. Friends join with a six-character code or a QR code, on PC and phone
+- Everyone plays whenever they like, and only once. You can pause at any time and carry on later exactly where you stopped, even in the middle of a shot
+- The balls of the others fly along as ghosts, and after every hole you see how they did
+- Cliffhanger: the penalty areas along the cliffs now show as strong red lines on the hole map, no longer as thin lines on the ground. The rules stay the same
+
 ## Alpha 11 (0.1.0)
 
 New versions of your courses are waiting under “Courses”, and our server got an update.

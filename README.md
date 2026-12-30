@@ -18,7 +18,7 @@ Play with your launch monitor, an Xbox controller, your mouse or two thumbs on y
 <a href="https://theclubhouse.monaco85.de"><img src="bilder/knopf-homepage.webp" height="40" alt="Homepage"></a>
 <a href="https://discord.gg/GKpNphzhDD"><img src="bilder/knopf-discord.webp" height="40" alt="Discord"></a>
 
-**Alpha 11 is here:** a new alpine driving range, crisp edges on GC Bruchstal and Teufelsgrat, and short codes to share your player card. [See all the news](NEWS.md)
+**Alpha 12 is here:** tournaments with friends on PC and Android, everyone plays whenever they like. And two more courses for the phone. [See all the news](NEWS.md)
 
 <a href="#for-your-simulator"><img src="bilder/weg-simulator.webp" width="49%" alt="Got a simulator? Real club, real ball. The Clubhouse shows the flight."></a>
 <a href="#for-your-sofa"><img src="bilder/weg-sofa.webp" width="49%" alt="Got a sofa? Both sticks back, both sticks forward. Timing is everything."></a>
@@ -31,7 +31,9 @@ Play with your launch monitor, an Xbox controller, your mouse or two thumbs on y
 
 Open a game under “Multiplayer” and send your friends the code, or leave it open so anyone can join. You stand on the tee together, see each other swing and follow every ball. Everyone plays the same hole at the same time, so nobody has to wait.
 
-With the [Android app](#get-the-alpha) you play in the same round as your friends on PC, at GC Bruchstal or Cliffhanger. Multiplayer comes to the Mac with the next Mac version.
+With the [Android app](#get-the-alpha) you play in the same round as your friends on PC, at GC Bruchstal, Teufelsgrat, Cliffhanger or Treasure Run Island Weltuntergang. On the Mac, multiplayer is new in Alpha 10 and hasn’t been tested in a full round yet.
+
+No time to play together? Create a tournament under “Tournament”: pick the course, the rules and how long everyone has to play. Your friends join with a code or a QR code, on PC or Android, and play whenever they like. The balls of the others fly along as ghosts.
 
 ## No two courses alike
 
@@ -116,13 +118,13 @@ On our Discord you can find people to play with, get help and request new course
 
 ## Get the alpha
 
-Alpha 11 is free. Three courses are included, you can download the others under “Courses” in the main menu.
+Alpha 12 is free. Three courses are included, you can download the others under “Courses” in the main menu.
 
-**Windows:** Download the Windows ZIP file from the [Alpha 11 page](https://github.com/Monaco85/TheClubhouse/releases/tag/v0.1.0-alpha.11), extract all of it and run `TheClubhouse.exe`.
+**Windows:** Download the Windows ZIP file from the [Alpha 12 page](https://github.com/Monaco85/TheClubhouse/releases/tag/v0.1.0-alpha.12), extract all of it and run `TheClubhouse.exe`.
 
-**Android (test version):** Download the [app](https://github.com/Monaco85/TheClubhouse/releases/download/android-10/TheClubhouse-0.1.0-android.10.apk) (106 MB) right on your phone and tap it. Android asks whether your browser may install apps. Allow it for this step. You need Android 8 or later. You swing with two thumbs, and you download GC Bruchstal and Cliffhanger in the app. Launch monitors don’t work on the phone. [What’s new in the app](ANDROID.md)
+**Android (test version):** Download the [app](https://github.com/Monaco85/TheClubhouse/releases/download/android-11/TheClubhouse-0.1.0-android.11.apk) (106 MB) right on your phone and tap it. Android asks whether your browser may install apps. Allow it for this step. You need Android 8 or later. You swing with two thumbs, and you download GC Bruchstal, Teufelsgrat, Cliffhanger and Treasure Run Island Weltuntergang in the app. Launch monitors don’t work on the phone. [What’s new in the app](ANDROID.md)
 
-**Mac (first test version, Alpha 8):** Download the [Mac ZIP file](https://github.com/Monaco85/TheClubhouse/releases/download/v0.1.0-alpha.8/TheClubhouse-0.1.0-alpha.8-Mac.zip), open it and move TheClubhouse to your Applications folder. If macOS blocks the first start, go to System Settings → Privacy & Security and click “Open Anyway”. You play with an Xbox controller or the mouse, launch monitors and multiplayer don’t work on the Mac yet. There are no in-game updates on the Mac yet either, so get new versions here. So far it has only been tested on one Mac with an M2 Pro.
+**Mac (first test version, Alpha 10):** Download the [Mac ZIP file](https://github.com/Monaco85/TheClubhouse/releases/download/v0.1.0-alpha.10/TheClubhouse-0.1.0-alpha.10-Mac.zip), open it and move TheClubhouse to your Applications folder. If macOS blocks the first start, go to System Settings → Privacy & Security and click “Open Anyway”. You play with an Xbox controller or the mouse, launch monitors don’t work on the Mac yet. There are no in-game updates on the Mac yet either, so get new versions here. So far it has only been tested on one Mac with an M2 Pro.
 
 The game isn’t finished yet. It may crash, and a lot can still change between versions. Did something go wrong? Open an [issue](../../issues) and tell us what happened and which version you are playing. The version is shown at the bottom of the main menu.
 

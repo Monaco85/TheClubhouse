@@ -1,5 +1,14 @@
 # News for the Android app
 
+## Android 11 (0.1.0)
+
+- **Tournaments with friends:** pick a course, set how long everyone has to play and choose the rules for all. Friends join with a six-character code or a QR code, on phone and PC
+- Everyone plays whenever they like, and only once. Pause at any time and carry on later exactly where you stopped
+- The balls of the others fly along as ghosts, and after every hole you see how they did
+- **Two more courses:** Teufelsgrat in the high mountains and Treasure Run Island Weltuntergang with its erupting volcano, 18 holes each. Download them under “Courses”
+- Cliffhanger: the penalty areas along the cliffs now show as strong red lines on the hole map
+- The panel with the other players on the course is larger
+
 ## Android 10 (0.1.0)
 
 - Approach shots and chips stop sooner: greens grip more and short shots carry more spin
