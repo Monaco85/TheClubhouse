@@ -120,7 +120,7 @@ On our Discord you can find people to play with, get help and request new course
 
 Beta 1 is free. Three courses are included, you can download the others under “Courses” in the main menu.
 
-**Windows:** Download the Windows ZIP file from the [Beta 1 page](https://github.com/Monaco85/TheClubhouse/releases/tag/v0.1.0-beta.1), extract all of it and run `TheClubhouse.exe`.
+**Windows:** Download the Windows ZIP file from the [Beta 1 page](https://github.com/Monaco85/TheClubhouse/releases/tag/v0.1.0-beta.1), extract all of it and run `TheClubhouse.exe`. You can also get the Windows version on [itch.io](https://monaco85.itch.io/the-clubhouse).
 
 **Android (test version):** Download the [app](https://github.com/Monaco85/TheClubhouse/releases/download/android-14/TheClubhouse-0.1.0-android.14.apk) (107 MB) right on your phone and tap it. Android asks whether your browser may install apps. Allow it for this step. You need Android 8 or later. You swing with two thumbs, and you download GC Bruchstal, Teufelsgrat, Cliffhanger and Treasure Run Island Weltuntergang in the app. Launch monitors don’t work on the phone. [What’s new in the app](ANDROID.md)
 
