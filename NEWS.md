@@ -1,5 +1,15 @@
 # News
 
+## Beta 1 (0.1.0)
+
+Our first beta! From here on, we focus on fixing bugs. Most of this comes from your reports again.
+
+- Much less stutter when you hit the ball, most noticeably on GC Bruchstal
+- You can use another club on the green, for example to chip across a slope: press P, scroll the mouse wheel or change clubs on the controller
+- The gimme circle around the hole now shows up for chips from 50 meters in, and it stays while the ball is moving. It’s blue while your ball is outside and turns green once it’s close enough
+- Distances in meters, speeds in mph: you can now choose this mix under Settings
+- The detailed shot data has a new value, “Carry raw”: how far the shot would fly on flat ground, without wind and without the effect of a bad lie
+
 ## Alpha 12 (0.1.0)
 
 - Tournaments with friends: pick a course, set how long everyone has to play, from an hour to several weeks, and choose the rules for all: tees, flags, wind, green speed, gimmes and difficulty. Friends join with a six-character code or a QR code, on PC and phone

@@ -1,5 +1,19 @@
 # News for the Android app
 
+## Android 14 (0.1.0)
+
+- **Gimme circle:** blue while your ball is outside, green once it’s close enough. It now also shows up for chips from 50 meters in and stays while the ball is moving
+- **Any club on the green:** use ‹ and › to take a wedge instead of the putter, for example to chip across a slope. After the shot you’re back on the putter
+- **Report a problem:** at the bottom of the home screen and in the menu of every round. Write a few words, a picture of the game and the log are added for you. You see everything before it’s sent and can leave out the picture
+- Distances in meters, speeds in mph: you can now choose this mix in the settings. The shot data also shows “Raw carry”: how far the shot would fly on flat ground without wind
+- Pictures on the home screen for Driving Range, Neon Range and Dock9-HD
+- A “Privacy” button on the home screen
+
+## Android 12 (0.1.0)
+
+- **New driving range in the Alps:** mountains, forest and seven targets up to 295 m, just like on the PC. Download it once under “Courses”, then the “Driving range” tile opens it. Without the download you keep the simple range
+- **GC Bruchstal looks much better:** figures instead of rings on the tees, a fairy-tale tower on hole 1, and crisp edges between fairway, semi-rough, rough, green and sand. Update the course under “Courses”
+
 ## Android 11 (0.1.0)
 
 - **Tournaments with friends:** pick a course, set how long everyone has to play and choose the rules for all. Friends join with a six-character code or a QR code, on phone and PC
