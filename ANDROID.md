@@ -1,5 +1,11 @@
 # News for the Android app
 
+## Android 15 (0.1.0)
+
+- **New course, Bambam Beach:** 18 Stone Age holes above the sea, with surf below the cliffs and a few surprises along the way. Download it under “Courses”, it needs this version
+- **Tall grass** now shows up from 64 m away on every course instead of growing in front of your feet
+- The hole map now shows the white out-of-bounds lines next to the red ones
+
 ## Android 14 (0.1.0)
 
 - **Gimme circle:** blue while your ball is outside, green once it’s close enough. It now also shows up for chips from 50 meters in and stays while the ball is moving
